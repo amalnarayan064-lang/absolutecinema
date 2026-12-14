@@ -1,16 +1,9 @@
 # AbsoluteCinema
 
-Sit in the seat before you book it — cinema theatres across Ernakulam district, Kerala, with a district map, screens and showtimes, seat layout, and a first-person head view from your exact seat with the trailer playing on the hall screen.
+Cinema theatres in Ernakulam district, Kerala, with a theatre map, screen and showtime selection, seat layout, and a first-person view from a chosen seat.
 
-## Run locally
+Demo booking only: listings are dated 12 Dec 2026, availability and prices are illustrative, hall geometry is an estimated seat-view model, and demo booking codes are decorative and not for entry. No payment is taken.
 
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000
-```
+Live: https://muse.ai/s/ernakulam-cinema-seat-view-oxp77s21bwxt8/xur9soqp5WQmU6h7HmSjKdRxc8-gZc9LALEFDU4VCAU
 
-Or simply open `index.html` in a browser. The app is a single self-contained HTML file.
-
-Booking in this build is a demo: no real payment is taken and no personal details are collected.
-
-Live demo: https://muse.ai/s/ernakulam-cinema-seat-view-oxp77s21bwxt8/xur9soqp5WQmU6h7HmSjKdRxc8-gZc9LALEFDU4VCAU
+Open `index.html` in a browser to run locally.
